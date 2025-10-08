@@ -10,7 +10,8 @@ venv/
 .venv/
 django1/envname/
 # IDE
-.vscode/
 .idea/
 # OS
 .DS_Store
+config.bat
+node_modules
